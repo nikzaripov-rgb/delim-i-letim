@@ -1,4 +1,4 @@
-const CACHE = 'delim-i-letim-v3';
+const CACHE = 'delim-i-letim-v4';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
