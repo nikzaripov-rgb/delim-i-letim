@@ -1,0 +1,21 @@
+{
+  "name": "Делим и летим — космическая математика",
+  "short_name": "Делим и летим",
+  "description": "Игровые космические миссии для тренировки деления",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f5ff",
+  "theme_color": "#6d5ce8",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
